@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-07)
+## Unreleased (2026-12-10)
 
 <section class="features">
 
@@ -34,6 +34,7 @@ This release closes the following issue:
 
 <details>
 
+-   [`fde5e54`](https://github.com/stdlib-js/stdlib/commit/fde5e54960d2f099cd1a456a15dc807a1f7cc90a) - **refactor:** use `constants/float64/nan` in `stats/base/dists/invgamma/quantile` [(#17188)](https://github.com/stdlib-js/stdlib/pull/17188) _(by Kartik)_
 -   [`343ead9`](https://github.com/stdlib-js/stdlib/commit/343ead96836e3b069ce48b9d749ce4881174dd2d) - **test:** migrate `stats/base/dists/invgamma/quantile` to ULP-based assertions [(#16004)](https://github.com/stdlib-js/stdlib/pull/16004) _(by Athan Reines)_
 -   [`8df3c50`](https://github.com/stdlib-js/stdlib/commit/8df3c505604130c2c0cdf20814d2126c9ef58e69) - **docs:** fix parameter descriptions and update spacing [(#13671)](https://github.com/stdlib-js/stdlib/pull/13671) _(by Philipp Burckhardt)_
 -   [`b06219c`](https://github.com/stdlib-js/stdlib/commit/b06219c7a1fa57a41fa94841738a83f2d98f62bd) - **chore:** clean-up [(#13653)](https://github.com/stdlib-js/stdlib/pull/13653) _(by Philipp Burckhardt)_
@@ -51,9 +52,10 @@ This release closes the following issue:
 
 ### Contributors
 
-A total of 4 people contributed to this release. Thank you to the following contributors:
+A total of 5 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
+-   Kartik
 -   Lokesh Ranjan
 -   Philipp Burckhardt
 -   Ujjwal Verma
